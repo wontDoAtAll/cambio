@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12355b">
+<title>Cambio PLN EUR</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, sans-serif; background: #12355b; color: #fff; }
+  main { max-width: 430px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 1.1rem; text-align: center; margin: 4px 0 12px; }
+  .box { background: #fff; color: #10202f; border-radius: 14px; padding: 12px 16px; }
+  .label { font-size: .85rem; color: #52687d; }
+  .value { font-size: 2.4rem; font-weight: 700; text-align: right; overflow-wrap: anywhere; line-height: 1.25; }
+  #swap { display: block; width: 100%; margin: 8px 0; padding: 12px; border: 0; border-radius: 12px; background: #ffd166; color: #10202f; font: 600 1rem system-ui, sans-serif; }
+  #feeInfo { font-size: .9rem; text-align: right; color: #52687d; min-height: 1.2em; }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 10px 0; font-size: .95rem; }
+  input { width: 90px; padding: 8px; border-radius: 8px; border: 0; font-size: 1.1rem; text-align: right; }
+  #keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  #keys button { padding: 12px 0; font-size: 1.6rem; border: 0; border-radius: 12px; background: #1f4a78; color: #fff; }
+  #keys button:active { background: #3a6ea5; }
+  #keys .clear { grid-column: span 3; font-size: 1rem; background: #7a2e3a; }
+  #status { font-size: .85rem; text-align: center; color: #cfe0f0; margin: 12px 0 6px; }
+  #refresh, #manual { background: none; border: 1px solid #8fb3d9; color: #fff; border-radius: 10px; padding: 8px 12px; font-size: .85rem; }
+  .actions { display: flex; justify-content: center; gap: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Cambio złoty / euro</h1>
+
+  <div class="box">
+    <div class="label" id="fromLabel"></div>
+    <div class="value" id="from">0</div>
+  </div>
+  <button id="swap" type="button">&#8645; Inverti</button>
+  <div class="box">
+    <div class="label" id="toLabel"></div>
+    <div class="value" id="to" aria-live="polite">0,00</div>
+    <div id="feeInfo"></div>
+  </div>
+
+  <label class="row">Commissione banca / carta (%)
+    <input id="fee" type="text" inputmode="decimal" placeholder="0">
+  </label>
+
+  <div id="keys">
+    <button>7</button><button>8</button><button>9</button>
+    <button>4</button><button>5</button><button>6</button>
+    <button>1</button><button>2</button><button>3</button>
+    <button>,</button><button>0</button><button data-key="back" aria-label="Cancella ultima cifra">&#9003;</button>
+    <button class="clear" data-key="clear">Azzera</button>
+  </div>
+
+  <div id="status">Cambio non ancora disponibile</div>
+  <div class="actions">
+    <button id="refresh" type="button">Aggiorna cambio</button>
+    <button id="manual" type="button">Cambio manuale</button>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

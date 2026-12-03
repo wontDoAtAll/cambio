@@ -1,0 +1,37 @@
+CAMBIO PLN EUR: PUBBLICAZIONE E INSTALLAZIONE
+(da fare una volta sola, meglio dal PC e prima di partire)
+
+A) PUBBLICARE SU GITHUB
+1. Estrai lo ZIP in una cartella del PC.
+2. Vai su https://github.com e accedi.
+3. In alto a destra premi "+" e poi "New repository".
+4. Repository name: cambio
+   Visibilità: Public (con l'account gratuito Pages richiede un repository pubblico).
+   Attiva "Add README". Premi "Create repository".
+5. Nella pagina del repository: "Add file" > "Upload files".
+6. Trascina nella pagina i FILE estratti (non lo ZIP e non la cartella):
+   index.html, app.js, sw.js, manifest.webmanifest, icon-192.png, icon-512.png
+7. In basso premi "Commit changes".
+8. Apri "Settings" del repository, poi "Pages" nel menu a sinistra.
+9. In "Build and deployment": Source = "Deploy from a branch",
+   Branch = main, cartella = / (root). Premi "Save".
+10. Attendi qualche minuto (fino a 10) e ricarica la pagina: comparirà l'indirizzo,
+    del tipo https://TUONOMEUTENTE.github.io/cambio/
+
+B) INSTALLARE SUL TELEFONO
+1. Apri quell'indirizzo con Chrome sul telefono (con internet attivo).
+2. Controlla che in basso compaia il cambio con la data.
+3. Menu con i tre puntini > "Aggiungi a schermata Home" oppure "Installa app".
+4. Aprila dalla nuova icona.
+5. Prova: attiva la modalità aereo e riaprila. Deve funzionare con l'ultimo cambio.
+
+C) USO
+- Digita l'importo con la tastiera dell'app. "Inverti" cambia direzione.
+- Commissione: scrivi la percentuale della tua banca o carta (resta memorizzata).
+  PLN verso EUR: il risultato è quanto spendi in euro, commissione compresa.
+  EUR verso PLN: il risultato è quanti złoty ottieni spendendo quegli euro.
+- "Cambio manuale": per usare il cambio di un cartello o cambiavalute.
+  Resta fisso finché non premi "Aggiorna cambio".
+- Il cambio automatico è un valore di riferimento (fonte: frankfurter.dev):
+  banca e cambiavalute possono applicare valori diversi.
+- Eventuali commissioni fisse non sono calcolate.
